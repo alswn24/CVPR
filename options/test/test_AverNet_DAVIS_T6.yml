@@ -8,10 +8,10 @@ datasets:
   test:
     name: DAVIS_AIO_T6_Test
     type: VideoRecurrentTestDataset
-    dataroot_lq: datasets/DAVIS_t6 # The root of lq frames
-    dataroot_gt: datasets/DAVIS-GT # The root of GT frames
+    dataroot_lq: my_test/LQ # The root of lq frames
+    dataroot_gt: my_test/GT # The root of GT frames
 
-    cache_data: true
+    cache_data: False
     io_backend:
       type: disk
 

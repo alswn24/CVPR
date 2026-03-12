@@ -1,5 +1,6 @@
 # ignored folders
-# datasets/*
+datasets/*
+my_test/*
 experiments/*
 results/*
 tb_logger/*
@@ -23,6 +24,13 @@ version.py
 *.gif
 *.pth
 *.zip
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.flv
+*.wmv
 
 # template
 
